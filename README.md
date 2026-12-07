@@ -1,5 +1,15 @@
 # IDENTITYSCOPE
 
+[![GitHub Stars](https://img.shields.io/github/stars/rs9313399-dot/IDENTITYSCOPE?style=for-the-badge)](https://github.com/rs9313399-dot/IDENTITYSCOPE)
+[![GitHub Forks](https://img.shields.io/github/forks/rs9313399-dot/IDENTITYSCOPE?style=for-the-badge)](https://github.com/rs9313399-dot/IDENTITYSCOPE/forks)
+[![GitHub Issues](https://img.shields.io/github/issues/rs9313399-dot/IDENTITYSCOPE?style=for-the-badge)](https://github.com/rs9313399-dot/IDENTITYSCOPE/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/rs9313399-dot/IDENTITYSCOPE?style=for-the-badge)](https://github.com/rs9313399-dot/IDENTITYSCOPE/pulls)
+[![Last Commit](https://img.shields.io/github/last-commit/rs9313399-dot/IDENTITYSCOPE?style=for-the-badge)](https://github.com/rs9313399-dot/IDENTITYSCOPE/commits/main)
+[![Repository Size](https://img.shields.io/github/repo-size/rs9313399-dot/IDENTITYSCOPE?style=for-the-badge)](https://github.com/rs9313399-dot/IDENTITYSCOPE)
+<br />
+[![Primary Language](https://img.shields.io/github/languages/top/rs9313399-dot/IDENTITYSCOPE?label=Primary%20Language&style=for-the-badge)](https://github.com/rs9313399-dot/IDENTITYSCOPE)
+[![Technology Stack](https://img.shields.io/badge/Stack-Next.js%20%7C%20React%20%7C%20TypeScript%20%7C%20Bun%20%7C%20Prisma%20%7C%20SQLite-2F6FEB?style=for-the-badge)](https://github.com/rs9313399-dot/IDENTITYSCOPE/blob/main/package.json)
+
 IDENTITYSCOPE is a Next.js digital identity intelligence dashboard that scans public developer, website, email, and social signals and turns them into a structured profile report.
 
 The project is designed for portfolio audits, developer research, public profile analysis, and documentation-quality scoring.
